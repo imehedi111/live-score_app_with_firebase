@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "760087702496",
+    "firebase_url": "https://wpdevbd111.firebaseio.com",
+    "project_id": "wpdevbd111",
+    "storage_bucket": "wpdevbd111.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760087702496:android:89bb5a4b1c5a54c8f65985",
+        "android_client_info": {
+          "package_name": "com.example.live_score_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "760087702496-jafdf64if3m6mouf7s6o4tvnaaa32q76.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2mD1SU8q3x1figUGl2oHqap8ptNdEEKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "760087702496-jafdf64if3m6mouf7s6o4tvnaaa32q76.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760087702496:android:75a60a33a18148e9f65985",
+        "android_client_info": {
+          "package_name": "com.example.live_score_new_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "760087702496-jafdf64if3m6mouf7s6o4tvnaaa32q76.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2mD1SU8q3x1figUGl2oHqap8ptNdEEKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "760087702496-jafdf64if3m6mouf7s6o4tvnaaa32q76.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760087702496:android:b68af103cd0045baf65985",
+        "android_client_info": {
+          "package_name": "com.gmail.imehedi111.wordpressdeveloperbd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "760087702496-jafdf64if3m6mouf7s6o4tvnaaa32q76.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2mD1SU8q3x1figUGl2oHqap8ptNdEEKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "760087702496-jafdf64if3m6mouf7s6o4tvnaaa32q76.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
